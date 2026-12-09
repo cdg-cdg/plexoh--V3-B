@@ -1,0 +1,30 @@
+name: Compilar APK Plexoh
+
+on:
+  push:
+    branches: [ "main" ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar codigo
+        uses: actions/checkout@v4
+
+      - name: Configurar Java 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'jetbrains'
+
+      - name: Compilar APK Debug
+        run: ./gradlew assembleDebug
+
+      - name: Guardar APK generado
+        uses: actions/upload-artifact@v4
+        with:
+          name: Plexoh-App-APK
+          path: "**/build/outputs/apk/**/*.apk"
+          if-no-files-found: error

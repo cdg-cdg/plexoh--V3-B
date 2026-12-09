@@ -1,0 +1,89 @@
+# Plexoh Default Shield Rules (Base ligera offline)
+# Reemplazable 100% desde Escudo y Filtros mediante URL externa o archivo .txt / .json
+
+# --- Ad Networks & Trackers ---
+0.0.0.0 doubleclick.net
+0.0.0.0 pagead2.googlesyndication.com
+0.0.0.0 googleadservices.com
+0.0.0.0 googletagmanager.com
+0.0.0.0 googletagservices.com
+0.0.0.0 adservice.google.com
+0.0.0.0 ads.yahoo.com
+0.0.0.0 analytics.yahoo.com
+0.0.0.0 ads.twitter.com
+0.0.0.0 static.ads-twitter.com
+0.0.0.0 connect.facebook.net
+0.0.0.0 pixel.facebook.com
+0.0.0.0 adnxs.com
+0.0.0.0 taboola.com
+0.0.0.0 outbrain.com
+0.0.0.0 pubmatic.com
+0.0.0.0 rubiconproject.com
+0.0.0.0 openx.net
+0.0.0.0 criteo.com
+0.0.0.0 criteo.net
+0.0.0.0 casalemedia.com
+0.0.0.0 scorecardresearch.com
+0.0.0.0 quantserve.com
+0.0.0.0 amazon-adsystem.com
+0.0.0.0 media.net
+0.0.0.0 mgid.com
+0.0.0.0 revcontent.com
+0.0.0.0 popads.net
+0.0.0.0 popcash.net
+0.0.0.0 propellerads.com
+0.0.0.0 exoclick.com
+0.0.0.0 trafficjunky.net
+0.0.0.0 juicyads.com
+0.0.0.0 adsterra.com
+0.0.0.0 hilltoads.com
+0.0.0.0 onclickads.net
+0.0.0.0 pushwoosh.com
+0.0.0.0 onesignal.com
+0.0.0.0 hotjar.com
+0.0.0.0 mixpanel.com
+0.0.0.0 segment.io
+0.0.0.0 amplitude.com
+0.0.0.0 appsflyer.com
+0.0.0.0 branch.io
+0.0.0.0 adjust.com
+0.0.0.0 chartboost.com
+0.0.0.0 applovin.com
+0.0.0.0 unityads.unity3d.com
+0.0.0.0 vungle.com
+0.0.0.0 inmobi.com
+0.0.0.0 mopub.com
+0.0.0.0 smartadserver.com
+0.0.0.0 zeotap.com
+
+# --- EasyList Domain & Path Patterns ---
+||googlesyndication.com^
+||doubleclick.net^
+||adsystem.com^
+||adserver.com^
+||adservice.^
+||popads.net^$popup
+||popcash.net^$popup
+||propellerads.com^$popup
+||onclickads.net^$popup
+||exoclick.com^$popup
+||adsterra.com^$popup
+
+# --- URL Regex Patterns ---
+/\/(ads|adserver|pagead|popunder|popup|banner_ad|track_click)\//
+/[?&](utm_source|fbclid|gclid|mc_cid)=.*&ad_/
+
+# --- Anti-Redirect Hijacking Patterns ---
+redirect:popads.net
+redirect:popcash.net
+redirect:propellerads.com
+redirect:onclickads.net
+redirect:adsterra.com
+redirect:clk.tradedoubler.com
+redirect:adf.ly
+redirect:ouo.io
+redirect:linkvertise.com
+redirect:shorte.st
+redirect:bc.vc
+redirect:go.ad2up.com
+redirect:aclick.
